@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" data-cart-page>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bag | T-LUXE</title>
+  <meta name="description" content="Review your shopping bag and proceed to checkout at Aurel Atelier.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-name">T-LUXE</span>
+        <span class="logo-tagline">Accessories Atelier</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="homepage.html">Collections</a></li>
+          <li><a class="nav-link" href="lookbook.html">Lookbook</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="login.html" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+        <a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></a>
+        <a class="icon-btn" href="cart.html" aria-label="Shopping bag" style="position: relative;">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" data-cart-count>0</span>
+        </a>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay"></div>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-header">
+      <a class="logo" href="index.html"><span class="logo-name">T-LUXE</span></a>
+      <button class="icon-btn" type="button" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a class="mobile-nav-link" href="index.html">Home</a></li>
+      <li><a class="mobile-nav-link" href="homepage.html">Collections</a></li>
+      <li><a class="mobile-nav-link" href="lookbook.html">Lookbook</a></li>
+      <li><a class="mobile-nav-link" href="about.html">About</a></li>
+      <li><a class="mobile-nav-link" href="contact.html">Contact</a></li>
+      <li><a class="mobile-nav-link" href="wishlist.html">Wishlist</a></li>
+      <li><a class="mobile-nav-link" href="cart.html">Shopping Bag</a></li>
+    </ul>
+  </nav>
+
+  <main style="padding-top: 120px;">
+    <section class="section">
+      <div class="container">
+        <div class="breadcrumbs" style="justify-content: flex-start; margin-bottom: 32px;">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Shopping Bag</span>
+        </div>
+        <h1 class="page-hero-title" style="margin-bottom: 48px;">Shopping Bag</h1>
+
+        <div class="cart-container">
+          <div class="cart-items" data-cart-items>
+          </div>
+
+          <div class="cart-summary">
+            <h3>Order Summary</h3>
+            <div class="cart-summary-row">
+              <span>Subtotal</span>
+              <span data-cart-subtotal>$0</span>
+            </div>
+            <div class="cart-summary-row">
+              <span>Shipping</span>
+              <span>Complimentary</span>
+            </div>
+            <div class="cart-summary-row">
+              <span>Total</span>
+              <span data-cart-total>$0</span>
+            </div>
+            <button class="btn btn-primary w-full" type="button">Proceed to Checkout</button>
+            <p style="text-align: center; margin-top: 16px; font-size: 0.8125rem; color: var(--text-muted);">Taxes calculated at checkout</p>
+          </div>
+        </div>
+
+        <div class="empty-state" data-cart-empty hidden>
+          <i class="fa-solid fa-bag-shopping empty-state-icon"></i>
+          <h3 class="empty-state-title">Your bag is empty</h3>
+          <p class="empty-state-description">Looks like you haven't added anything to your bag yet.</p>
+          <a class="btn btn-primary" href="homepage.html">Start Shopping</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html"><span class="logo-name">AUREL</span><span class="logo-tagline">Accessories Atelier</span></a>
+          <p>Modern accessories for men and women, built around quiet luxury, clarity, and ease of wear.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Shop</h4>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="homepage.html">Collections</a></li>
+            <li><a class="footer-link" href="homepage.html#essentials">Essentials</a></li>
+            <li><a class="footer-link" href="lookbook.html">Lookbook</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Help</h4>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="faq.html">FAQ</a></li>
+            <li><a class="footer-link" href="shipping.html">Shipping & Returns</a></li>
+            <li><a class="footer-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="mailto:hello@aurelatelier.com">hello@aurelatelier.com</a></li>
+            <li><span class="footer-link">Lagos, Nigeria</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Aurel Atelier. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

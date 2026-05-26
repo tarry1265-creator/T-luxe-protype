@@ -1,0 +1,15 @@
+@import url("./styles.css");
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(113, 90, 90, 0.16), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(55, 53, 62, 0.14), transparent 28%),
+    #d3dad9;
+}
+
+.auth-intro h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2.5rem, 4vw, 3.8rem);
+  line-height: 0.98;
+  margin: 12px 0 16px;
+}

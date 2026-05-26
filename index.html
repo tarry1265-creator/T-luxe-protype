@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T-LUXE | Premium Accessories for Modern Living</title>
+  <meta name="description" content="Discover refined watches, leather goods, and jewelry crafted for a calm, premium wardrobe. T-LUXE balances timeless design with everyday practicality.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-name">T-LUXE</span>
+        <span class="logo-tagline">Accessories Atelier</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link active" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="homepage.html">Collections</a></li>
+          <li><a class="nav-link" href="lookbook.html">Lookbook</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="login.html" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+        <a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></a>
+        <a class="icon-btn" href="cart.html" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-cart-count>0</span></a>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay"></div>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-header">
+      <a class="logo" href="index.html"><span class="logo-name">AUREL</span></a>
+      <button class="icon-btn" type="button" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a class="mobile-nav-link" href="index.html">Home</a></li>
+      <li><a class="mobile-nav-link" href="homepage.html">Collections</a></li>
+      <li><a class="mobile-nav-link" href="lookbook.html">Lookbook</a></li>
+      <li><a class="mobile-nav-link" href="about.html">About</a></li>
+      <li><a class="mobile-nav-link" href="contact.html">Contact</a></li>
+      <li><a class="mobile-nav-link" href="wishlist.html">Wishlist</a></li>
+      <li><a class="mobile-nav-link" href="cart.html">Shopping Bag</a></li>
+      <li><a class="mobile-nav-link" href="login.html">Sign In</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <p style="color: var(--text-muted); font-size: 0.875rem;">hello@aurelatelier.com</p>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">New Collection 2026</span>
+          <h1 class="hero-title">Accessories with <span>intention</span></h1>
+          <p class="hero-description">
+            Curated pieces that balance quiet luxury with everyday wearability.
+            Designed for those who value clarity, quality, and timeless appeal.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="homepage.html">Shop Collection</a>
+            <a class="btn btn-secondary btn-lg" href="lookbook.html">View Lookbook</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">250+</span>
+              <span class="stat-label">Curated pieces</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">4.9</span>
+              <span class="stat-label">Average rating</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">48h</span>
+              <span class="stat-label">Dispatch time</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-decoration hero-decoration-1"></div>
+          <div class="hero-decoration hero-decoration-2"></div>
+          <img class="hero-image-main" src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1200&q=80" alt="Premium chronograph watch with leather strap">
+          <img class="hero-image-float hero-image-float-1" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=80" alt="Gold hoop earrings">
+          <img class="hero-image-float hero-image-float-2" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="Structured leather shoulder bag">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-lg">
+          <span class="eyebrow">Featured</span>
+          <h2>Our most loved pieces</h2>
+        </div>
+        <div class="product-scroll">
+          <article class="product-card" data-product-card data-product-slug="noir-chronograph">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=800&q=80" alt="Noir Chronograph">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="noir-chronograph" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Noir Chronograph</h3>
+              <p class="product-card-subtitle">Timepieces</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$168</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card data-product-slug="luna-hoop-set">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=80" alt="Luna Hoop Set">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="luna-hoop-set" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Luna Hoop Set</h3>
+              <p class="product-card-subtitle">Jewelry</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$86</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card data-product-slug="rowan-leather-wallet">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80" alt="Rowan Leather Wallet">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="rowan-leather-wallet" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Rowan Leather Wallet</h3>
+              <p class="product-card-subtitle">Leather Goods</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$74</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card data-product-slug="mira-shoulder-bag">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="Mira Shoulder Bag">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="mira-shoulder-bag" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Mira Shoulder Bag</h3>
+              <p class="product-card-subtitle">Bags</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$148</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 5.0</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card data-product-slug="everett-buckle">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80" alt="Everett Buckle Belt">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="everett-buckle" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Everett Buckle Belt</h3>
+              <p class="product-card-subtitle">Leather Goods</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$68</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card data-product-slug="solstice-sunglasses">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=800&q=80" alt="Solstice Sunglasses">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="solstice-sunglasses" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Solstice Sunglasses</h3>
+              <p class="product-card-subtitle">Eyewear</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$124</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card data-product-slug="ava-chain-bracelet">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80" alt="Ava Chain Bracelet">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="ava-chain-bracelet" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Ava Chain Bracelet</h3>
+              <p class="product-card-subtitle">Jewelry</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$52</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card data-product-slug="elliot-cardholder">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80" alt="Elliot Cardholder">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="elliot-cardholder" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Elliot Cardholder</h3>
+              <p class="product-card-subtitle">Leather Goods</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$45</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 4.6</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card data-product-slug="nadia-tote">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80" alt="Nadia Tote">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="nadia-tote" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Nadia Tote</h3>
+              <p class="product-card-subtitle">Bags</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$178</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card data-product-slug="lena-minimalist-watch">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=800&q=80" alt="Lena Minimalist Watch">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="lena-minimalist-watch" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Lena Minimalist Watch</h3>
+              <p class="product-card-subtitle">Timepieces</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$195</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card data-product-slug="celine-gold-necklace">
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80" alt="Celine Gold Necklace">
+              <div class="product-card-actions">
+                <button class="action-btn" type="button" data-quick-view aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                <button class="action-btn" type="button" data-toggle-wishlist="celine-gold-necklace" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="action-btn" type="button" data-add-to-cart aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Celine Gold Necklace</h3>
+              <p class="product-card-subtitle">Jewelry</p>
+              <div class="product-card-footer">
+                <span class="product-card-price">$98</span>
+                <span class="card-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="showcase">
+          <article class="showcase-card" style="background-image: url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1200&q=80');">
+            <div class="showcase-content">
+              <span class="eyebrow" style="color: var(--accent);">Men's Edit</span>
+              <h3 class="showcase-title">Refined simplicity</h3>
+              <p class="showcase-description">Clean lines, premium materials, and understated elegance for the modern gentleman.</p>
+              <a class="btn btn-primary" href="homepage.html#mens-edit">Shop Men's</a>
+            </div>
+          </article>
+          <article class="showcase-card" style="background-image: url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80');">
+            <div class="showcase-content">
+              <span class="eyebrow" style="color: var(--accent);">Women's Edit</span>
+              <h3 class="showcase-title">Quiet luxury</h3>
+              <p class="showcase-description">Soft silhouettes, warm neutrals, and refined details for everyday elegance.</p>
+              <a class="btn btn-primary" href="homepage.html#womens-edit">Shop Women's</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-lg">
+          <span class="eyebrow">Why Aurel</span>
+          <h2>Designed for real life</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-body">
+              <i class="fa-solid fa-gem" style="font-size: 2rem; color: var(--accent); margin-bottom: 16px;"></i>
+              <h3 class="card-title">Premium Materials</h3>
+              <p class="card-description">Soft-grain leather, polished steel, and refined finishes selected for longevity and comfort.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <i class="fa-solid fa-box-open" style="font-size: 2rem; color: var(--accent); margin-bottom: 16px;"></i>
+              <h3 class="card-title">Gift-Ready Packaging</h3>
+              <p class="card-description">Every order arrives in signature matte boxes with tissue and a handwritten care card.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <i class="fa-solid fa-rotate-left" style="font-size: 2rem; color: var(--accent); margin-bottom: 16px;"></i>
+              <h3 class="card-title">Easy Returns</h3>
+              <p class="card-description">14-day window for hassle-free exchanges or full refunds on all full-price items.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-lg">
+          <span class="eyebrow">Collections</span>
+          <h2>Shop by category</h2>
+        </div>
+        <div class="product-scroll">
+          <article class="product-card" data-product-card>
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=80" alt="Watches">
+              <div class="card-badges"><span class="badge badge-accent">48 Products</span></div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Watches</h3>
+              <p class="product-card-subtitle">Timeless timepieces</p>
+              <a class="card-link" href="homepage.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=80" alt="Jewelry">
+              <div class="card-badges"><span class="badge badge-accent">64 Products</span></div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Jewelry</h3>
+              <p class="product-card-subtitle">Sculpted pieces</p>
+              <a class="card-link" href="homepage.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80" alt="Bags">
+              <div class="card-badges"><span class="badge badge-accent">38 Products</span></div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Bags & Leather</h3>
+              <p class="product-card-subtitle">Structured silhouettes</p>
+              <a class="card-link" href="homepage.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=900&q=80" alt="Eyewear">
+              <div class="card-badges"><span class="badge badge-accent">22 Products</span></div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Eyewear</h3>
+              <p class="product-card-subtitle">Sunglasses & Frames</p>
+              <a class="card-link" href="homepage.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=900&q=80" alt="Belts">
+              <div class="card-badges"><span class="badge badge-accent">18 Products</span></div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Belts</h3>
+              <p class="product-card-subtitle">Leather & Metal</p>
+              <a class="card-link" href="homepage.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=900&q=80" alt="Scarves">
+              <div class="card-badges"><span class="badge badge-accent">24 Products</span></div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Scarves</h3>
+              <p class="product-card-subtitle">Silk & Cashmere</p>
+              <a class="card-link" href="homepage.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=80" alt="Bracelets">
+              <div class="card-badges"><span class="badge badge-accent">32 Products</span></div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Bracelets</h3>
+              <p class="product-card-subtitle">Chain & Cuff</p>
+              <a class="card-link" href="homepage.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card-media">
+              <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=80" alt="Wallets">
+              <div class="card-badges"><span class="badge badge-accent">28 Products</span></div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">Wallets</h3>
+              <p class="product-card-subtitle">Slim & Bifold</p>
+              <a class="card-link" href="homepage.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="newsletter">
+          <div class="newsletter-content">
+            <span class="eyebrow" style="color: var(--accent);">Stay Connected</span>
+            <h2 class="newsletter-title">Join the Aurel community</h2>
+            <p class="newsletter-description">Get early access to new collections, exclusive offers, and styling inspiration delivered to your inbox.</p>
+            <form class="newsletter-form" data-newsletter-form>
+              <input class="newsletter-input" type="email" name="email" placeholder="Enter your email address" aria-label="Email address" required>
+              <button class="btn btn-primary" type="submit">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html"><span class="logo-name">AUREL</span><span class="logo-tagline">Accessories Atelier</span></a>
+          <p>Modern accessories for men and women, built around quiet luxury, clarity, and ease of wear.</p>
+          <div class="footer-social">
+            <a class="icon-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="icon-btn" href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a class="icon-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Shop</h4>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="homepage.html#mens-edit">Men's Collection</a></li>
+            <li><a class="footer-link" href="homepage.html#womens-edit">Women's Collection</a></li>
+            <li><a class="footer-link" href="homepage.html#essentials">Shared Essentials</a></li>
+            <li><a class="footer-link" href="lookbook.html">Lookbook</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Help</h4>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="faq.html">FAQ</a></li>
+            <li><a class="footer-link" href="shipping.html">Shipping & Returns</a></li>
+            <li><a class="footer-link" href="care.html">Care Guide</a></li>
+            <li><a class="footer-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="mailto:hello@aurelatelier.com">hello@aurelatelier.com</a></li>
+            <li><span class="footer-link">Mon - Sat / 10:00 - 18:00</span></li>
+            <li><span class="footer-link">Lagos, Nigeria</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Aurel Atelier. All rights reserved.</span>
+        <span>Designed for a premium accessories experience.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" data-quick-view-modal aria-hidden="true">
+    <div class="modal">
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=80" alt="" data-modal-image>
+        </div>
+        <div class="modal-content">
+          <button class="icon-btn modal-close" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+          <span class="eyebrow">Quick View</span>
+          <h3 data-modal-title style="font-size: 1.75rem; margin-bottom: 8px;">Product Title</h3>
+          <p data-modal-description style="color: var(--text-secondary); margin-bottom: 16px;">Product description goes here.</p>
+          <p class="product-info-price" data-modal-price style="font-size: 1.5rem; font-weight: 700; margin-bottom: 24px;">$0</p>
+          <div class="flex gap-sm">
+            <a class="btn btn-primary" href="product.html" data-modal-link>View Full Details</a>
+            <button class="btn btn-secondary" type="button" data-add-to-cart>Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

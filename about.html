@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | T-LUXE</title>
+  <meta name="description" content="Learn the story behind Aurel Atelier and our commitment to quiet luxury and timeless design.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-name">T-LUXE</span><span class="logo-tagline">Accessories Atelier</span></a>
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="homepage.html">Collections</a></li>
+          <li><a class="nav-link" href="lookbook.html">Lookbook</a></li>
+          <li><a class="nav-link active" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="login.html" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+        <a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></a>
+        <a class="icon-btn" href="cart.html" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-cart-count>0</span></a>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay"></div>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-header">
+      <a class="logo" href="index.html"><span class="logo-name">T-LUXE</span></a>
+      <button class="icon-btn" type="button" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a class="mobile-nav-link" href="index.html">Home</a></li>
+      <li><a class="mobile-nav-link" href="homepage.html">Collections</a></li>
+      <li><a class="mobile-nav-link" href="lookbook.html">Lookbook</a></li>
+      <li><a class="mobile-nav-link" href="about.html">About</a></li>
+      <li><a class="mobile-nav-link" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span>About</span></div>
+        <h1 class="page-hero-title">Our Story</h1>
+        <p class="page-hero-description">Quiet luxury, timeless design, and everyday practicality.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
+          <div>
+            <span class="eyebrow">The Beginning</span>
+            <h2 style="font-size: 2.5rem; margin-bottom: 24px;">Designed for real life</h2>
+            <p class="lead">Aurel Atelier was created with a simple belief: accessories should elevate your everyday without overwhelming it.</p>
+            <p style="color: var(--text-secondary); margin-top: 16px; line-height: 1.8;">Every piece in our collection is crafted with premium materials, thoughtful details, and a commitment to timeless appeal. We believe in quality over quantity, and in accessories that become better with time.</p>
+          </div>
+          <div>
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=80" alt="Aurel Atelier workshop" style="width: 100%; border-radius: var(--radius-xl);">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="text-center mb-lg">
+          <span class="eyebrow">Our Values</span>
+          <h2>What we stand for</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-body">
+              <i class="fa-solid fa-leaf" style="font-size: 2rem; color: var(--accent); margin-bottom: 16px;"></i>
+              <h3 class="card-title">Sustainability</h3>
+              <p class="card-description">We choose quality over quantity, using premium materials that last and packaging that respects the environment.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <i class="fa-solid fa-heart" style="font-size: 2rem; color: var(--accent); margin-bottom: 16px;"></i>
+              <h3 class="card-title">Craftsmanship</h3>
+              <p class="card-description">Every piece is designed with attention to detail, ensuring it looks beautiful and functions flawlessly.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <i class="fa-solid fa-star" style="font-size: 2rem; color: var(--accent); margin-bottom: 16px;"></i>
+              <h3 class="card-title">Timelessness</h3>
+              <p class="card-description">We create accessories that transcend trends, becoming lasting staples in your wardrobe.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="newsletter">
+          <div class="newsletter-content">
+            <span class="eyebrow" style="color: var(--accent);">Stay Connected</span>
+            <h2 class="newsletter-title">Join the Aurel community</h2>
+            <p class="newsletter-description">Get early access to new collections, exclusive offers, and styling inspiration.</p>
+            <form class="newsletter-form" data-newsletter-form>
+              <input class="newsletter-input" type="email" placeholder="Enter your email address" required>
+              <button class="btn btn-primary" type="submit">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html"><span class="logo-name">AUREL</span><span class="logo-tagline">Accessories Atelier</span></a>
+          <p>Modern accessories for men and women.</p>
+        </div>
+        <div><h4 class="footer-title">Shop</h4><ul class="footer-links"><li><a class="footer-link" href="homepage.html">Collections</a></li><li><a class="footer-link" href="lookbook.html">Lookbook</a></li></ul></div>
+        <div><h4 class="footer-title">Help</h4><ul class="footer-links"><li><a class="footer-link" href="faq.html">FAQ</a></li><li><a class="footer-link" href="shipping.html">Shipping</a></li><li><a class="footer-link" href="contact.html">Contact</a></li></ul></div>
+        <div><h4 class="footer-title">Contact</h4><ul class="footer-links"><li><a class="footer-link" href="mailto:hello@aurelatelier.com">hello@aurelatelier.com</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 Aurel Atelier.</span></div>
+    </div>
+  </footer>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

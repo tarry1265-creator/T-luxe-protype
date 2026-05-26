@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-product-page>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product | T-LUXE</title>
+  <meta name="description" content="View product details at Aurel Atelier.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-name">T-LUXE</span>
+        <span class="logo-tagline">Accessories Atelier</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="homepage.html">Collections</a></li>
+          <li><a class="nav-link" href="lookbook.html">Lookbook</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="login.html" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+        <a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></a>
+        <a class="icon-btn" href="cart.html" aria-label="Shopping bag">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" data-cart-count>0</span>
+        </a>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay"></div>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-header">
+      <a class="logo" href="index.html"><span class="logo-name">T-LUXE</span></a>
+      <button class="icon-btn" type="button" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a class="mobile-nav-link" href="index.html">Home</a></li>
+      <li><a class="mobile-nav-link" href="homepage.html">Collections</a></li>
+      <li><a class="mobile-nav-link" href="lookbook.html">Lookbook</a></li>
+      <li><a class="mobile-nav-link" href="about.html">About</a></li>
+      <li><a class="mobile-nav-link" href="contact.html">Contact</a></li>
+      <li><a class="mobile-nav-link" href="cart.html">Shopping Bag</a></li>
+    </ul>
+  </nav>
+
+  <main style="padding-top: 120px;">
+    <section class="section">
+      <div class="container">
+        <div class="breadcrumbs" style="justify-content: flex-start; margin-bottom: 32px;">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="homepage.html">Collections</a>
+          <span>/</span>
+          <span data-breadcrumb-product>Product</span>
+        </div>
+
+        <div class="product-detail-grid">
+          <div class="product-gallery">
+            <img class="product-main-image" src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1200&q=80" alt="Product" data-main-image>
+            <div class="product-thumbnails" data-product-thumbs>
+              <button class="product-thumbnail active" type="button" data-thumb data-image="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=800&q=80" aria-label="View image 1">
+                <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=200&q=80" alt="Thumbnail 1">
+              </button>
+              <button class="product-thumbnail" type="button" data-thumb data-image="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=800&q=80" aria-label="View image 2">
+                <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=200&q=80" alt="Thumbnail 2">
+              </button>
+            </div>
+          </div>
+
+          <div class="product-info">
+            <div class="product-info-header">
+              <p class="product-info-category" data-product-category>Category</p>
+              <h1 class="product-info-title" data-product-title>Product Title</h1>
+              <div class="product-info-rating">
+                <span class="card-rating"><i class="fa-solid fa-star"></i> <span data-product-rating>4.9 (126 reviews)</span></span>
+              </div>
+            </div>
+
+            <p class="product-info-price" data-product-price>$0 <s data-product-compare-price style="display: none;"></s></p>
+
+            <p class="product-info-description" data-product-description>
+              Product description goes here. This is a beautifully crafted accessory with premium materials and timeless design.
+            </p>
+
+            <div class="product-benefits" data-product-benefits>
+              <div class="product-benefit"><i class="fa-solid fa-check"></i> Premium materials</div>
+              <div class="product-benefit"><i class="fa-solid fa-check"></i> Gift-ready packaging</div>
+              <div class="product-benefit"><i class="fa-solid fa-check"></i> 14-day easy returns</div>
+            </div>
+
+            <div class="product-actions">
+              <button class="btn btn-primary btn-lg" type="button" data-add-to-cart style="flex: 1;">Add to Bag</button>
+              <button class="btn btn-secondary btn-lg" type="button" data-toggle-wishlist aria-label="Add to wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="product-benefits" style="background: transparent; padding: 0;">
+              <div class="product-benefit"><i class="fa-solid fa-truck"></i> Free shipping over $120</div>
+              <div class="product-benefit"><i class="fa-solid fa-box"></i> Delivered in signature packaging</div>
+              <div class="product-benefit"><i class="fa-solid fa-rotate"></i> 14-day hassle-free returns</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-lg">
+          <span class="eyebrow">You May Also Like</span>
+          <h2>Related products</h2>
+        </div>
+        <div class="grid grid-4" data-related-grid>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html"><span class="logo-name">AUREL</span><span class="logo-tagline">Accessories Atelier</span></a>
+          <p>Modern accessories for men and women, built around quiet luxury, clarity, and ease of wear.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Shop</h4>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="homepage.html">Collections</a></li>
+            <li><a class="footer-link" href="homepage.html#essentials">Essentials</a></li>
+            <li><a class="footer-link" href="lookbook.html">Lookbook</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Help</h4>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="faq.html">FAQ</a></li>
+            <li><a class="footer-link" href="shipping.html">Shipping & Returns</a></li>
+            <li><a class="footer-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="mailto:hello@aurelatelier.com">hello@aurelatelier.com</a></li>
+            <li><span class="footer-link">Lagos, Nigeria</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Aurel Atelier. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
